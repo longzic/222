@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>龙子成的个人网站</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        background-color: #eee;
+      }
+      /* * {
+        border: 1px solid;
+      } */
+       .yinying{
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+       }
+      .flex {
+        display: flex;
+      }
+      .baise {
+        background-color: white;
+      }
+      .flex1 {
+        flex: 1;
+      }
+      .column {
+        flex-direction: column;
+      }
+      .mg8{margin: 8px;
+      }
+      .mgr8{margin-right: 8px;
+      }
+      .mgt8{margin-top: 8px;
+      }
+      .daohang{
+        padding: 10px 20px;
+        cursor: pointer;
+        border-bottom: 1px solid #b6b4b4;
+        text-align: center;
+        font-size: 20px;
+      }
+      @media (max-width:600px){
+        .cebian{
+          display: none;
+        }
+        .neirong{
+          flex-direction: column;
+        }
+        .shujuqu{
+          flex-direction: column;
+        }
+        .youqu{
+          margin-left: 8px;
+        }
+        .shuju{
+          margin: 0 0px;
+          flex: auto;
+        }
+      }
+    </style>
+  </head>
+  <body class="flex">
+    <!-- 侧边栏 -->
+    <div style="width: 200px;z-index: 1;" class="cebian yinying">
+      <!-- 头像栏 -->
+       <div style="padding: 10px;align-items:center;justify-content: center;" class="flex yinying">
+        <img src="https://q4.itc.cn/q_70/images03/20250110/674d7fc66ea94e0f94b823765bb7677d.jpeg" style="width: 30px;height: 30px;border-radius: 50%;" >
+        <div style="margin-left: 10px;">Hello</div>
+       </div>
+      <!-- 导航栏 -->
+       <div class="flex1">
+        <div class="daohang">导&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;航</div>
+        <div class="daohang">导&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;航</div>
+        <div class="daohang">导&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;航</div>
+        <div class="daohang">导&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;航</div>
+       </div>
+    </div>
+    <!-- 主区域 -->
+    <div class="flex1 flex column">
+      <!-- 头部栏 -->
+      <div style="height: 83px;z-index: 1;" class="baise yinying"></div>
+      <!-- 内容区 -->
+      <div style="overflow: auto;" class="neirong flex">
+      <!-- 左区 -->
+      <div style="flex: 3" class="flex column mg8">
+        <!-- 数据区 -->
+         <div class="flex shujuqu">
+          <!-- 数据块 -->
+           <div style="height: 100px;text-align: center;align-content: center;" class="shuju flex1 baise yinying mgr8">今天是2025年9月25日</div>
+           <div style="height: 100px;text-align: center;align-content: center;" class="shuju flex1 baise yinying mgr8">这是我自己制作的一个网页模板</div>
+           <div style="height: 100px;text-align: center;align-content: center;" class="shuju flex1 baise yinying mgr8">下面我再继续深化一下，点缀一点细节</div>
+           <div style="height: 100px;text-align: center;align-content: center;" class="shuju flex1 baise yinying">敬请期待</div>
+         </div>
+        <!-- 列表区 -->
+         <div class="flex column">
+          <!-- 列表项 -->
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+           <div style="height: 160px;" class="baise yinying mgt8"></div>
+         </div>
+      </div>
+      <!-- 右区 -->
+      <div style="flex: 1" class="flex column mgr8 mgt8 youqu">
+        <!-- 提示区 -->
+         <div style="height: 150px;" class="baise yinying"></div>
+        <!-- 消息区 -->
+         <div style="height: 300px;" class="baise yinying mgt8"></div>
+      </div>
+    </div>
+    <div></div>
+    <div></div>
+  </body>
+</html>
